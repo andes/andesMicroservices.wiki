@@ -4,9 +4,8 @@ Dentro de este repositorio se encuentra el proyecto de **bi-queries**.
  Para configurar y ejecutar el micro-servicio seguir los pasos de: 
 [README.md bi-queries](https://github.com/andes/andesMicroservices/tree/master/bi-queries#readme)
 
-La variable de entorno utilizada (MONGO_HOST) la podemos configurar en el archivo _index.ts_.
-
-Por ejemplo, para la base local :
+NOTA: La variable de entorno utilizada (MONGO_HOST) la podemos configurar en el archivo _index.ts_.
+Por ejemplo, para la base local agregamos:
 
     const MONGO_HOST = process.env.MONGO_HOST || 'mongodb://localhost:27017/andes?authSource=admin';
 
