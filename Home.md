@@ -4,9 +4,12 @@
 ## Instalación inicial
 
 Para comenzar a trabajar con algún microservicio debemos clonar el repositorio de andesMicroservices:
-`git clone https://github.com/andes/andesMicroservices`
+
+> `git clone https://github.com/andes/andesMicroservices`
+
 
 Dentro de este repositorio se encuentra una carpeta por cada micro-servicio.
+
 
 Para ejecutar cualquiera de estos micro-servicios, la primera vez debemos:
 1. Instalar las dependencias del repositorio principal andesMicroservices: 
@@ -18,7 +21,9 @@ Para ejecutar cualquiera de estos micro-servicios, la primera vez debemos:
 > `cd ..` 
 > `tsc`
 
-*** 
+
+***
+
 
 ## Instalación en un micro-servicio
 Una vez hecho lo anterior (al menos una vez), para ejecutar algún micro-servicio:
