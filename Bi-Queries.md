@@ -1,21 +1,15 @@
+Dentro de este repositorio se encuentra el proyecto de **bi-queries**. 
+
 ## Configuración
+ Para configurar y ejecutar el micro-servicio seguir los pasos de: 
+[README.md bi-queries](https://github.com/andes/andesMicroservices/tree/master/bi-queries#readme)
 
-Para comenzar a trabajar con algún microservicio debemos clonar el repositorio de andesMicroservices. 
+La variable de entorno utilizada (MONGO_HOST) la podemos configurar en el archivo _index.ts_.
 
-`git clone` [https://github.com/andes/andesMicroservices](https://github.com/andes/andesMicroservices)
+Por ejemplo, para la base local :
 
-Dentro de este repositorio se encuentra el proyecto de bi-queries. En el archivo index.ts debemos configurar la constante MONGO_HOST, que debe apuntar a la base donde se encuentra la colección queries con las consultas. Por ejemplo, si yo tengo en mi base local las consultas que quiero ejecutar, hago:
+    const MONGO_HOST = process.env.MONGO_HOST || 'mongodb://localhost:27017/andes?authSource=admin';
 
-`const MONGO_HOST = process.env.MONGO_HOST || 'mongodb://localhost:27017/andes?authSource=admin';`
-
-Hay que instalar las dependencias tanto en la carpeta principal de andesMicroservices como en el proyecto bi-queries.
-Después, sobre el proyecto principal compilar:
-
-`tsc`
-
-Puede ser que largue errores por no tener los config.private en los otros microservicios, pero se pueden ignorar. Por último, dentro de bi-queries corremos el servicio:
-
-`node index.js`
 
 ## Estructura de las queries
 
