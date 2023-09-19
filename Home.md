@@ -1,7 +1,7 @@
 
 # Andes Microservices
 
-## Configuración
+## Instalación inicial
 
 Para comenzar a trabajar con algún microservicio debemos clonar el repositorio de andesMicroservices. 
 
