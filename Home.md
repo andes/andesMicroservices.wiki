@@ -33,10 +33,13 @@ Para ejecutar cualquiera de estos micro-servicios, la primera vez debemos:
 ## Instalación en un micro-servicio
 Una vez hecho lo anterior (al menos una vez), para ejecutar algún micro-servicio:
 * Instalar las dependencias en la carpeta del micro-servicio que quiero ejecutar (ejemplo bi-queries): 
+
        `cd bi-queries` 
        `npm install`
 * Variables de Entorno: Agregar las configuraciones que requiera cada micro-servicio (ver descripción de cada uno).
 * Generar los archivos Javascript en el micro-servicio:
+
        `tsc`
 * Ejecutar el archivo index.js con node: 
+
        `node index.js`
