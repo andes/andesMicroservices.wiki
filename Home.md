@@ -1,2 +1,27 @@
 
-Bienvenido a Andes Microservices wiki!
+# Bienvenido a Andes Microservices wiki!
+
+## Configuración
+
+Para comenzar a trabajar con algún microservicio debemos clonar el repositorio de andesMicroservices. 
+
+`git clone` [https://github.com/andes/andesMicroservices](https://github.com/andes/andesMicroservices)
+
+Dentro de este repositorio se encuentra una carpeta por cada micro-servicio.
+
+Para ejecutar cualquiera de estos micro-servicios, la primera vez debemos:
+1. Instalar las dependencias del repositorio principal andesMicroservices: `npm install`.
+1. Instalar las dependencias en bootstrap: 
+`cd bootstrap`
+`npm install`
+1. Generar los archivos Javascript en andesMicroservices:
+`cd ..` 
+`tsc`
+
+
+Si ya he hecho lo anterior (al menos una vez), para ejecutar algún micro-servicio:
+1. Instalar las dependencias en el micro-servicio que quiero ejecutar (ejemplo bi-queries): cd bi-queries` `npm install`.
+1. **Variables de Entorno**: Agregar las configuraciones que requiera cada micro-servicio (ver descripción de cada uno).
+1. Generar los archivos Javascript en el micro-servicio:
+`tsc`
+1. Ejecutarlo: `node index.js`
