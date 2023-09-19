@@ -1,5 +1,5 @@
 
-# Bienvenido a Andes Microservices wiki!
+# Bienvenido a Andes Microservices
 
 ## Configuración
 
