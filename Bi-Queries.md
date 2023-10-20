@@ -86,7 +86,7 @@ Las queries también se pueden usar para exportar los datos que se obtienen a ot
 }
 ```
 
-##  Acceso a api de bi-queries:
+##  RUTAS:
 Todas las rutas que tenemos disponibles se encuentran en index.ts `https://github.com/andes/andesMicroservices/blob/master/bi-queries/index.ts`. 
 Ejemplo:
 * Desde MS: `localhost:3000/queries/:id/csv`
