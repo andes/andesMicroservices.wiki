@@ -16,9 +16,9 @@ Una query tiene el siguiente formato:
 
 ```
 {
-   "_id" : "5e7d2fb18fe0e0cde9ed6076",
-   "nombre" : "prestacion",
-   "coleccion" : "prestaciones",
+   "_id" : "5e7d2fb18fe0e0cde9ed6044",
+   "nombre" : "nombre-query",
+   "coleccion" : "nombre_coleccion-bd",
    "query" : [
        {
     "!match" : {
