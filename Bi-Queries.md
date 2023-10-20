@@ -53,15 +53,15 @@ Puede recibir argumentos, e insertarlos en el aggregate. Por ejemplo:
 "argumentos" : [ 
                {
                  "key" : "desde",
-        		"label" : "Desde",
-        		"tipo" : "date",
-        		"required" : true 
+        	"label" : "Desde",
+        	"tipo" : "date",
+        	"required" : true 
                },
     	       {
                  "key" : "hasta",
-        		"label" : "Hasta",
-        		"tipo" : "date",
-	                "required" : true 
+        	"label" : "Hasta",
+        	"tipo" : "date",
+	        "required" : true 
                }
 ]
 ```
@@ -86,14 +86,13 @@ Las queries también se pueden usar para exportar los datos que se obtienen a ot
 }
 ```
 
-_* Por un bug no se pueden ejecutar queries que no tengan argumentos. Devuelve el error "Cannot read property 'concat' of undefined"._
+##  Acceso a api de bi-queries:
+Todas las rutas que tenemos disponibles se encuentran en index.ts `https://github.com/andes/andesMicroservices/blob/master/bi-queries/index.ts`. 
+Ejemplo:
+* Desde MS: `localhost:3000/queries/:id/csv`
 
-##  Probando las queries
+* Desde api de Andes: La API funciona como "proxy" entre al microservicio y redirecciona cada petición agregando “bi” a la ruta del microservicio. Si la api corre en localhost, con puerto 3002.
+   GET a `localhost:3002/api/bi/csv`, reemplazando :id por el nombre de la query
 
-Las queries se pueden probar usando Postman. Por ejemplo, para probar una y verificar que el csv que devuelve sea el correcto, hacemos una llamada GET a _http://localhost:3000/queries/:id/csv_, reemplazando :id por el nombre de la query (corre en el puerto 3000 por defecto).
-
-Todas las rutas que tenemos disponibles se encuentran en index.ts.
-
-La API  funciona como proxy entre la APP y el microservicio y redirecciona cada petición de “bi” al microservicio. Entonces, también podemos probar una ruta desde postman con las rutas que comienzan con  “localhost:3002/api/bi/…”, suponiendo que la API corre en localhost puerto 3002.
 
 
