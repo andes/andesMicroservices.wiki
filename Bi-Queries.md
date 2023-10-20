@@ -89,10 +89,12 @@ Las queries también se pueden usar para exportar los datos que se obtienen a ot
 ##  RUTAS:
 Todas las rutas disponibles se encuentran en [index.ts](https://github.com/andes/andesMicroservices/blob/master/bi-queries/index.ts). 
 Ejemplo de ruta para ejecutar una consulta, que se encuentra en la colección de _queries_.
-* Desde MS: `localhost:3000/queries/:id/csv`
+* Desde MS: `localhost:3000/queries/:id/csv`:
 
 * Desde api de Andes: La API funciona como "proxy" entre al microservicio y redirecciona cada petición agregando “bi” a la ruta del microservicio. Si la api corre en localhost, con puerto 3002.
-   GET a `localhost:3002/api/bi/csv`, reemplazando :id por el nombre de la query
+   GET a `localhost:3002/api/bi/csv`.
+
+Reemplazando :id por el nombre de la query a utilizar.
 
 
 
