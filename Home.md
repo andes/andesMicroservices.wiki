@@ -39,7 +39,7 @@ Una vez hecho lo anterior (al menos una vez), para ejecutar algún micro-servici
 * Variables de Entorno: Agregar las configuraciones que requiera cada micro-servicio (ver descripción de cada uno). Ej: archivo config.private.ts
 * Generar los archivos Javascript en el micro-servicio:
 
-    npm run tsc
+       npm run tsc
 
 * Ejecutar el archivo index.js con node: 
 
